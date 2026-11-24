@@ -1,0 +1,61 @@
+[
+  {"rank": 10, "category": "mongolia", "headline": "Нийгмийн халамжийн тэтгэвэр 600,000₮ боллоо", "media": [
+    {"file": "photos/world/r10-1.jpg", "word": "", "focus": "50% 50%", "credit": "Alexkom000 · CC BY 4.0", "kind": "file", "frame": {"cx": 0.489}},
+    {"file": "photos/world/r10-2.jpg", "word": "600,000₮", "focus": "50% 50%", "credit": "Chongkian · CC BY-SA 4.0", "kind": "illustration", "frame": {"cx": 0.443}},
+    {"file": "photos/world/r10-3.jpg", "word": "Өндөр", "focus": "50% 50%", "credit": "Jonathan Konrath · CC BY 4.0", "kind": "illustration", "frame": {"cx": 0.49}}
+  ]},
+  {"rank": 9, "category": "entertainment", "headline": "Хайди Клум аварга гарын хувцастай ирлээ", "media": [
+    {"file": "video/world/r9-v1.mp4", "word": "", "focus": "50% 50%", "credit": "Katerina Holmes · Pexels License", "kind": "illustration"},
+    {"file": "photos/world/r9-1.jpg", "word": "Клум", "focus": "50% 44%", "credit": "Colleen Sturtevant · CC BY-SA 4.0", "kind": "file"},
+    {"file": "photos/world/r9-2.jpg", "word": "Харри", "focus": "50% 39%", "credit": "Wilnel José Verdú Guerrero · CC BY-SA 4.0", "kind": "file"},
+    {"file": "video/world/r9-v2.mp4", "word": "Pizza", "focus": "50% 50%", "credit": "NaIzletuSi ™ · CC BY 3.0", "kind": "illustration"}
+  ]},
+  {"rank": 8, "category": "sports", "headline": "WNBA: анхны Game 7-д Valkyries аварга боллоо", "media": [
+    {"file": "photos/world/r8-1.jpg", "word": "", "focus": "50% 50%", "credit": "Sarah Stierch · CC0", "kind": "file", "frame": {"cx": 0.481}},
+    {"file": "photos/world/r8-2.jpg", "word": "Valkyries", "focus": "50% 44%", "credit": "John McClellan · CC BY-SA 4.0", "kind": "file"},
+    {"file": "video/world/r8-v2.mp4", "word": "2", "focus": "50% 50%", "credit": "Orhan Pergel · Pexels License", "kind": "illustration"}
+  ]},
+  {"rank": 7, "category": "incident", "headline": "Флоридад Learjet осолдож, 9 хүн амиа алджээ", "tone": "somber", "media": [
+    {"file": "photos/world/r7-1.jpg", "word": "", "focus": "50% 50%", "credit": "Mike Illien · CC BY-SA 4.0", "kind": "file", "frame": {"cx": 0.21, "cy": 0.5}},
+    {"file": "photos/world/r7-2.jpg", "word": "Шалтгааныг", "focus": "50% 50%", "credit": "DCAllStar · CC0", "kind": "file"},
+    {"file": "video/world/r7-v3.mp4", "word": "NTSB", "focus": "50% 50%", "credit": "National Transportation Safety Board · Public domain", "kind": "file"}
+  ]},
+  {"rank": 6, "category": "ai", "headline": "Anthropic IPO: улирлын орлого $17 тэрбум", "media": [
+    {"file": "video/world/r6-v1.mp4", "word": "", "focus": "50% 50%", "credit": "Offgrideli · Pexels License", "kind": "illustration"},
+    {"file": "photos/world/r6-2.jpg", "word": "Түүнд", "focus": "50% 50%", "credit": "Another Believer · CC BY-SA 4.0", "kind": "file", "frame": {"cx": 0.424}},
+    {"file": "photos/world/r6-3.jpg", "word": "цэвэр", "focus": "50% 50%", "credit": "Rsparks3 · CC0", "kind": "illustration"},
+    {"file": "photos/world/r6-5.jpg", "word": "Энэ", "focus": "50% 50%", "credit": "NOIRLab/NSF/AURA/T. Slovinský · CC BY 4.0", "kind": "illustration", "frame": {"cx": 0.444}}
+  ]},
+  {"rank": 5, "category": "cyber", "headline": "Европын дэлгүүрт хөргөгчийн сэжигтэй халдлага", "media": [
+    {"file": "photos/world/r5-1.jpg", "word": "", "focus": "50% 50%", "credit": "Jonatan Svensson Glad · Public domain", "kind": "illustration", "frame": {"cx": 0.481}},
+    {"file": "photos/world/r5-2.jpg", "word": "Швед,", "focus": "50% 50%", "credit": "Frankie Fouganthin · CC BY-SA 4.0", "kind": "illustration", "frame": {"cx": 0.436, "blur": 6}},
+    {"file": "video/world/r5-v1.mp4", "word": "Кибер", "focus": "50% 50%", "credit": "Jakub Zerdzicki · Pexels License", "kind": "illustration"}
+  ]},
+  {"rank": 4, "category": "sports", "headline": "Антонелли F1-ийн хамгийн залуу аварга боллоо", "media": [
+    {"file": "photos/world/r4-3.jpg", "word": "", "focus": "50% 57%", "credit": "Yu Chu Chin · CC BY-SA 4.0", "kind": "file", "frame": {"cx": 0.4158, "cy": 0.6948, "z": 1.4, "ty": 0.44}},
+    {"file": "photos/world/r4-2.jpg", "word": "Мексикийн", "focus": "50% 50%", "credit": "ProtoplasmaKid / Wikimedia Commons / CC-BY-SA 4.0", "kind": "file", "frame": {"cx": 0.402}},
+    {"file": "photos/world/r4-1.jpg", "word": "Ингэснээр", "focus": "50% 44%", "credit": "Steffen Prößdorf · CC BY-SA 4.0", "kind": "file"},
+    {"file": "video/world/r4-v2.mp4", "word": "хамгийн", "focus": "50% 50%", "credit": "Philip Wels · Pexels License", "kind": "illustration"}
+  ]},
+  {"rank": 3, "category": "crypto", "headline": "Binance хулгай: FBI Хойд Солонгосыг буруутгав", "media": [
+    {"file": "video/world/r3-v1.mp4", "word": "", "focus": "50% 50%", "credit": "Jakub Zerdzicki · Pexels License", "kind": "illustration"},
+    {"file": "photos/world/r3-1.jpg", "word": "Энэ", "focus": "50% 50%", "credit": "Satheesh Sankaran · CC BY 2.0", "kind": "illustration", "frame": {"cx": 0.598}},
+    {"file": "photos/world/r3-3.jpg", "word": "FBI", "focus": "50% 50%", "credit": "G. Edward Johnson · CC BY 4.0", "kind": "file", "frame": {"cx": 0.316}},
+    {"file": "photos/world/r3-5.jpg", "word": "Трамп", "focus": "50% 44%", "credit": "Joyce N. Boghosian / The White House · Public domain", "kind": "file"}
+  ]},
+  {"rank": 2, "category": "politics", "headline": "Демократ Стивенс Республикан Роджерсийг дэмжив", "media": [
+    {"file": "photos/world/r2-1.jpg", "word": "", "focus": "50% 44%", "credit": "Phi Nguyen / U.S. House · Public domain", "kind": "file"},
+    {"file": "video/world/r2-v1.mp4", "word": "Конгрессын", "focus": "50% 50%", "credit": "In Old News LLC · Pexels License", "kind": "file"},
+    {"file": "video/world/r2-v2.mp4", "word": "Мичиганы", "focus": "50% 50%", "credit": "Mohit Singh · Pexels License", "kind": "illustration"},
+    {"file": "photos/world/r2-5.jpg", "word": "Майк", "focus": "50% 47%", "credit": "U.S. Congress · Public domain", "kind": "file"},
+    {"file": "photos/world/r2-1.jpg", "word": "Стивенс", "focus": "50% 44%", "credit": "Phi Nguyen / U.S. House · Public domain", "kind": "file"}
+  ]},
+  {"rank": 1, "category": "world", "headline": "АНУ–Иран: Трамп цохилтыг үгүйсгээгүй", "tone": "somber", "media": [
+    {"file": "photos/world/r1-1.jpg", "word": "", "focus": "50% 52%", "credit": "Daniel Torok / White House · Public domain", "kind": "file"},
+    {"file": "photos/world/r1-2.jpg", "word": "дайрагдвал", "focus": "50% 50%", "credit": "ninara · CC BY 2.0", "kind": "illustration", "frame": {"cx": 0.519}},
+    {"file": "photos/world/r1-3.jpg", "word": "Катараар", "focus": "50% 50%", "credit": "Zairon · CC BY 4.0", "kind": "illustration", "frame": {"cx": 0.427}},
+    {"file": "photos/world/r1-4.jpg", "word": "Тоймч", "focus": "50% 44%", "credit": "Gage Skidmore · CC BY-SA 4.0", "kind": "file"},
+    {"file": "video/world/r1-v3.mp4", "word": "Энэ", "focus": "50% 50%", "credit": "Farshad G · Pexels License", "kind": "illustration"},
+    {"file": "photos/world/r1-5.jpg", "word": "Цагаан", "focus": "50% 50%", "credit": "AramilFeraxa · CC BY 4.0", "kind": "file"}
+  ]}
+]

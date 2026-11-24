@@ -1,0 +1,28 @@
+[
+  {"rank": 5, "category": "world", "headline": "Нөмрөгийн 80 орчим хувь шатжээ", "media": [
+    {"file": "photos/mongol-1/r5-1.jpg", "kind": "file", "word": "", "frame": {"cx": 0.5, "cy": 0.5, "z": 1.0}, "credit": "European Space Agency (contains modified Copernicus Sentinel data 2026) · Copernicus Sentinel data, free with attribution", "focus": "50% 50%"},
+    {"file": "photos/mongol-1/r5-2.jpg", "kind": "illustration", "word": "түймэрт", "frame": {"cx": 0.35, "cy": 0.45, "z": 1.0}, "credit": "NASA image by Jeff Schmaltz, MODIS Rapid Response Team · Public domain", "focus": "47% 45%"},
+    {"file": "photos/mongol-1/r5-3.jpg", "kind": "file", "word": "Хохирлыг", "frame": {"cx": 0.45, "cy": 0.65, "z": 1.8, "ty": 0.5}, "credit": "European Space Agency (contains modified Copernicus Sentinel data 2026) · Copernicus Sentinel data, free with attribution", "focus": "50% 50%"},
+    {"file": "photos/mongol-1/r5-4.jpg", "kind": "illustration", "word": "Хятадын", "frame": {"cx": 0.5, "cy": 0.5, "z": 1.0}, "credit": "Richard Mortel · CC BY 2.0", "focus": "50% 50%"}
+  ]},
+  {"rank": 4, "category": "politics", "headline": "МАН 304,000 гишүүнтэй боллоо", "media": [
+    {"file": "photos/mongol-1/r4-1.jpg", "kind": "file", "word": "", "frame": {"cx": 0.53, "cy": 0.5, "z": 1.05}, "credit": "xiquinhosilva · CC BY 2.0", "focus": "50% 50%"},
+    {"file": "photos/mongol-1/r4-2.jpg", "kind": "illustration", "word": "Ерөнх", "frame": {"cx": 0.48, "cy": 0.5, "z": 1.0}, "credit": "Alexkom000 · CC BY 4.0", "focus": "50% 50%"},
+    {"file": "photos/mongol-1/r4-3.jpg", "kind": "illustration", "word": "иргэд", "frame": {"cx": 0.45, "cy": 0.5, "z": 1.0}, "credit": "Bernard Gagnon · CC0", "focus": "50% 50%"}
+  ]},
+  {"rank": 3, "category": "politics", "headline": "2027 оны төсөв: 41.6 их наяд зарлага", "media": [
+    {"file": "photos/mongol-1/r3-1.jpg", "kind": "file", "word": "", "frame": {"cx": 0.42, "cy": 0.55, "z": 1.0}, "credit": "Brücke-Osteuropa · Public domain", "focus": "50% 55%"},
+    {"file": "photos/mongol-1/r3-2.jpg", "kind": "file", "word": "Орлого", "frame": {"cx": 0.45, "cy": 0.5, "z": 1.0}, "credit": "Chongkian · CC BY-SA 4.0", "focus": "50% 50%"},
+    {"file": "photos/mongol-1/r3-3.jpg", "kind": "illustration", "word": "төгрөг", "frame": {"cx": 0.37, "cy": 0.5, "z": 1.0}, "credit": "ChelizTolyattida · CC BY 4.0", "focus": "50% 50%"}
+  ]},
+  {"rank": 2, "category": "politics", "headline": "АН-ын генсекийг чөлөөлсөн нь маргаантай", "media": [
+    {"file": "photos/mongol-1/r2-1.jpg", "kind": "file", "word": "", "frame": {"cx": 0.5, "cy": 0.5, "z": 1.0}, "credit": "Chinneeb · CC BY-SA 3.0", "focus": "50% 50%"},
+    {"file": "photos/mongol-1/r2-2.jpg", "kind": "illustration", "word": "нарийн", "frame": {"cx": 0.5, "cy": 0.5, "z": 1.0}, "credit": "Chongkian · CC BY-SA 4.0", "focus": "50% 50%"},
+    {"file": "photos/mongol-1/r2-3.jpg", "kind": "illustration", "word": "Хорооны", "frame": {"cx": 0.5, "cy": 0.63, "z": 2.0, "ty": 0.5}, "credit": "Chongkian · CC BY-SA 4.0", "focus": "50% 50%"}
+  ]},
+  {"rank": 1, "category": "politics", "headline": "Ерөнхийлөгч шатахууны тасалдлыг шалгуулав", "media": [
+    {"file": "photos/mongol-1/r1-1.jpg", "kind": "file", "word": "", "frame": {"z": 1.25}, "credit": "Press Service of the President of the Republic of Azerbaijan · CC BY 4.0", "focus": "50% 44%"},
+    {"file": "photos/mongol-1/r1-2.jpg", "kind": "illustration", "word": "шатахуун", "frame": {"cx": 0.5, "cy": 0.5, "z": 1.0, "blur": 6}, "credit": "Jonashtand · CC BY-SA 4.0", "focus": "50% 50%"},
+    {"file": "photos/mongol-1/r1-3.jpg", "kind": "illustration", "word": "Тагнуулын", "frame": {"cx": 0.45, "cy": 0.55, "z": 1.0}, "credit": "Orgio89 · CC0", "focus": "50% 55%"}
+  ]}
+]

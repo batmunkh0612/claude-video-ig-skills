@@ -1,0 +1,50 @@
+{
+  "name": "news-reel",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "studio:mongol": "remotion studio src/index.ts --props='{\"edition\":\"mongol\"}'",
+    "render": "sh tools/render.sh world",
+    "render:mongol": "sh tools/render.sh mongol",
+    "master": "sh tools/master.sh out/world.mov out/world-master.mp4 3.0",
+    "master:mongol": "sh tools/master.sh out/mongol.mov out/mongol-master.mp4 3.0",
+    "check": "uv run tools/check_master.py out/world-master.mp4 out/world.mov",
+    "check:mongol": "uv run tools/check_master.py out/mongol-master.mp4 out/mongol.mov",
+    "render:world-1": "sh tools/render.sh world-1",
+    "master:world-1": "sh tools/master.sh out/world-1.mov out/world-1-master.mp4 3.0",
+    "check:world-1": "uv run tools/check_master.py out/world-1-master.mp4 out/world-1.mov",
+    "studio:world-1": "remotion studio src/index.ts --props='{\"edition\":\"world-1\"}'",
+    "render:world-2": "sh tools/render.sh world-2",
+    "master:world-2": "sh tools/master.sh out/world-2.mov out/world-2-master.mp4 3.0",
+    "check:world-2": "uv run tools/check_master.py out/world-2-master.mp4 out/world-2.mov",
+    "studio:world-2": "remotion studio src/index.ts --props='{\"edition\":\"world-2\"}'",
+    "render:world-3": "sh tools/render.sh world-3",
+    "master:world-3": "sh tools/master.sh out/world-3.mov out/world-3-master.mp4 3.0",
+    "check:world-3": "uv run tools/check_master.py out/world-3-master.mp4 out/world-3.mov",
+    "studio:world-3": "remotion studio src/index.ts --props='{\"edition\":\"world-3\"}'",
+    "render:mongol-1": "sh tools/render.sh mongol-1",
+    "master:mongol-1": "sh tools/master.sh out/mongol-1.mov out/mongol-1-master.mp4 3.0",
+    "check:mongol-1": "uv run tools/check_master.py out/mongol-1-master.mp4 out/mongol-1.mov",
+    "studio:mongol-1": "remotion studio src/index.ts --props='{\"edition\":\"mongol-1\"}'",
+    "render:mongol-2": "sh tools/render.sh mongol-2",
+    "master:mongol-2": "sh tools/master.sh out/mongol-2.mov out/mongol-2-master.mp4 3.0",
+    "check:mongol-2": "uv run tools/check_master.py out/mongol-2-master.mp4 out/mongol-2.mov",
+    "studio:mongol-2": "remotion studio src/index.ts --props='{\"edition\":\"mongol-2\"}'",
+    "render:mongol-3": "sh tools/render.sh mongol-3",
+    "master:mongol-3": "sh tools/master.sh out/mongol-3.mov out/mongol-3-master.mp4 3.0",
+    "check:mongol-3": "uv run tools/check_master.py out/mongol-3-master.mp4 out/mongol-3.mov",
+    "studio:mongol-3": "remotion studio src/index.ts --props='{\"edition\":\"mongol-3\"}'"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.484",
+    "@remotion/google-fonts": "4.0.484",
+    "@remotion/paths": "4.0.484",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "remotion": "4.0.484"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.17",
+    "typescript": "6.0.3"
+  }
+}

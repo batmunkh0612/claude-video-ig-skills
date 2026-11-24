@@ -1,0 +1,6 @@
+[submodule "vendor/earshot"]
+	path = vendor/earshot
+	url = https://github.com/Leonxlnx/earshot
+[submodule "vendor/video-shotcraft"]
+	path = vendor/video-shotcraft
+	url = https://github.com/Vincentwei1021/video-shotcraft

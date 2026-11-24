@@ -1,0 +1,29 @@
+[
+  {"rank": 5, "category": "politics", "headline": "Малайзын хаан Нажибын асуудлаар сануулав", "media": [
+    {"file": "photos/world-1/r5-1.jpg", "kind": "file", "word": "", "credit": "U.S. Embassy Kuala Lumpur · Public domain", "focus": "50% 44%"},
+    {"file": "photos/world-1/r5-2.jpg", "kind": "file", "word": "Нажиб", "credit": "Government of Malaysia · CC BY-SA 3.0", "focus": "50% 44%"},
+    {"file": "photos/world-1/r5-3.jpg", "kind": "file", "word": "тушаал", "credit": "CEphoto, Uwe Aranas · CC BY-SA 3.0", "focus": "50% 50%"},
+    {"file": "photos/world-1/r5-4.jpg", "kind": "illustration", "word": "Ерөнхий", "credit": "Wolfiewhite · CC0", "focus": "50% 50%"}
+  ]},
+  {"rank": 4, "category": "world", "headline": "Францад 146,000 хүн жагсав", "media": [
+    {"file": "photos/world-1/r4-1.jpg", "kind": "illustration", "word": "", "credit": "Silanoc · CC BY-SA 4.0", "focus": "50% 50%"},
+    {"file": "photos/world-1/r4-2.jpg", "kind": "illustration", "word": "146,000", "frame": {"cx": 0.55, "cy": 0.55}, "credit": "Chabe01 · CC BY-SA 4.0", "focus": "50% 55%"},
+    {"file": "photos/world-1/r4-3.jpg", "kind": "illustration", "word": "Дараалан", "credit": "Chabe01 · CC BY-SA 4.0", "focus": "50% 50%"}
+  ]},
+  {"rank": 3, "category": "world", "headline": "Ромын Пап Лео Уругвайд айлчлав", "media": [
+    {"file": "photos/world-1/r3-1.jpg", "kind": "file", "word": "", "credit": "Frodlekis · CC BY 4.0", "focus": "50% 47%"},
+    {"file": "photos/world-1/r3-2.jpg", "kind": "file", "word": "Уругвайд", "credit": "Mx. Granger · CC0", "focus": "50% 50%"},
+    {"file": "photos/world-1/r3-3.jpg", "kind": "illustration", "word": "мөргөлд", "frame": {"cx": 0.5, "cy": 0.45}, "credit": "U.S. Department of State · Public domain", "focus": "50% 45%"},
+    {"file": "photos/world-1/r3-4.jpg", "kind": "file", "word": "Тэрээр", "frame": {"cx": 0.52, "cy": 0.42, "z": 1.4}, "credit": "Frodlekis · CC BY 4.0", "focus": "50% 50%"}
+  ]},
+  {"rank": 2, "category": "politics", "headline": "Шинэ Зеландын сонгууль маш ойрхон", "media": [
+    {"file": "photos/world-1/r2-1.jpg", "kind": "file", "word": "", "credit": "Daderot · CC0", "focus": "50% 50%"},
+    {"file": "photos/world-1/r2-2.jpg", "kind": "file", "word": "Луксоны", "frame": {"cx": 0.18, "cy": 0.25, "z": 1.2}, "credit": "Office of the Governor-General (New Zealand) · CC BY-SA 4.0", "focus": "50% 30%"},
+    {"file": "photos/world-1/r2-3.jpg", "kind": "illustration", "word": "суудал", "credit": "Alison Newman · CC BY-SA 4.0", "focus": "50% 50%"}
+  ]},
+  {"rank": 1, "category": "politics", "headline": "Айзенкот засгийн газар байгуулна", "media": [
+    {"file": "photos/world-1/r1-1.jpg", "kind": "file", "word": "", "frame": {"cx": 0.54, "cy": 0.28}, "credit": "U.S. Embassy Jerusalem · CC BY 4.0", "focus": "50% 28%"},
+    {"file": "photos/world-1/r1-2.jpg", "kind": "file", "word": "Нетаньяхуд", "frame": {"cx": 0.83, "cy": 0.4, "z": 1.1}, "credit": "Speaker of the House Boehner (US Congress) · Public domain", "focus": "50% 44%"},
+    {"file": "photos/world-1/r1-3.jpg", "kind": "file", "word": "Гади", "credit": "Ronen Horesh (Knesset archive donation) · CC BY-SA 4.0", "focus": "50% 44%"}
+  ]}
+]

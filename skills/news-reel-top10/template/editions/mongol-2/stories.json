@@ -1,0 +1,169 @@
+[
+ {
+  "rank": 5,
+  "category": "world",
+  "headline": "72 ачааны машины 3 нь л замын хуудастай",
+  "media": [
+   {
+    "file": "photos/mongol-2/r5-1.jpg",
+    "kind": "illustration",
+    "word": "",
+    "credit": "Ludovic Hirlimann · CC BY-SA 2.0"
+   },
+   {
+    "file": "photos/mongol-2/r5-2.jpg",
+    "kind": "file",
+    "word": "том",
+    "credit": "Brücke-Osteuropa · Public domain"
+   },
+   {
+    "file": "photos/mongol-2/r5-3.jpg",
+    "kind": "illustration",
+    "word": "замын",
+    "credit": "Orgio89 · CC0"
+   },
+   {
+    "file": "photos/mongol-2/r5-4.jpg",
+    "kind": "illustration",
+    "word": "тонноос",
+    "credit": "Yaan · CC BY-SA 3.0"
+   }
+  ]
+ },
+ {
+  "rank": 4,
+  "category": "world",
+  "headline": "Хийн хордлого: 2,267 хүн, 30 амь",
+  "media": [
+   {
+    "file": "photos/mongol-2/r4-1.jpg",
+    "kind": "illustration",
+    "word": "",
+    "credit": "Einar Fredriksen · CC BY-SA 2.0"
+   },
+   {
+    "file": "photos/mongol-2/r4-2.jpg",
+    "kind": "illustration",
+    "word": "хордлогод",
+    "credit": "FASTILY · CC BY-SA 4.0"
+   },
+   {
+    "file": "photos/mongol-2/r4-3.jpg",
+    "kind": "illustration",
+    "word": "Шалгагчдад",
+    "frame": {
+     "cx": 0.5,
+     "cy": 0.5
+    },
+    "credit": "Quintin Soloviev · CC BY 4.0"
+   },
+   {
+    "file": "photos/mongol-2/r4-4.jpg",
+    "kind": "illustration",
+    "word": "зарим",
+    "credit": "Ksuryawanshi · CC BY-SA 3.0"
+   }
+  ],
+  "tone": "somber"
+ },
+ {
+  "rank": 3,
+  "category": "business",
+  "headline": "\"Ногоон өртөө\" Замын-Үүд хүртэл",
+  "media": [
+   {
+    "file": "photos/mongol-2/r3-1.jpg",
+    "kind": "illustration",
+    "word": "",
+    "credit": "David Berkowitz · CC BY 2.0"
+   },
+   {
+    "file": "photos/mongol-2/r3-2.jpg",
+    "kind": "file",
+    "word": "Замын",
+    "credit": "Ken Marshall · CC BY 2.0"
+   },
+   {
+    "file": "photos/mongol-2/r3-3.jpg",
+    "kind": "illustration",
+    "word": "цахилгаан",
+    "frame": {
+     "cx": 0.55,
+     "cy": 0.5
+    },
+    "credit": "MarcelX42 · CC BY-SA 4.0"
+   },
+   {
+    "file": "photos/mongol-2/r3-4.jpg",
+    "kind": "illustration",
+    "word": "\"Ногоон",
+    "credit": "Chongkian · CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "rank": 2,
+  "category": "business",
+  "headline": "Ипотекийн 50% орон нутагт",
+  "media": [
+   {
+    "file": "photos/mongol-2/r2-1.jpg",
+    "kind": "file",
+    "word": "",
+    "frame": {
+     "cx": 0.5,
+     "cy": 0.3
+    },
+    "credit": "Совет Федерации · CC BY 4.0"
+   },
+   {
+    "file": "photos/mongol-2/r2-2.jpg",
+    "kind": "illustration",
+    "word": "ипотекийн",
+    "credit": "Chinneeb · CC BY 4.0"
+   },
+   {
+    "file": "photos/mongol-2/r2-3.jpg",
+    "kind": "file",
+    "word": "Дорноговьд",
+    "credit": "Chinneeb · CC BY 4.0"
+   },
+   {
+    "file": "photos/mongol-2/r2-4.jpg",
+    "kind": "illustration",
+    "word": "түрээсийн",
+    "credit": "Arabsalam · CC BY-SA 4.0"
+   }
+  ]
+ },
+ {
+  "rank": 1,
+  "category": "business",
+  "headline": "Тэтгэвэр 10% нэмэгдэнэ",
+  "media": [
+   {
+    "file": "photos/mongol-2/r1-1.jpg",
+    "kind": "illustration",
+    "word": "",
+    "credit": "Jonashtand · CC BY-SA 4.0"
+   },
+   {
+    "file": "photos/mongol-2/r1-2.jpg",
+    "kind": "illustration",
+    "word": "тэтгэвэр",
+    "credit": "ChelizTolyattida · CC BY 4.0"
+   },
+   {
+    "file": "photos/mongol-2/r1-3.jpg",
+    "kind": "illustration",
+    "word": "ахмад",
+    "frame": {
+     "cx": 0.45,
+     "cy": 0.4,
+     "z": 1.0
+    },
+    "credit": "Taylor Weidman/The Vanishing Cultures Project · CC BY-SA 3.0"
+   }
+  ]
+ }
+]

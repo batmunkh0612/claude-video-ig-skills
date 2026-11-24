@@ -1,0 +1,7 @@
+node_modules/
+out/
+# Mixkit "House Vibez": licensed for use in the video, not for redistribution as a file
+public/audio/music.mp3
+tools/.bin/
+# full-size originals of the photos, re-downloadable from the links in each CREDITS.md
+photos-src/

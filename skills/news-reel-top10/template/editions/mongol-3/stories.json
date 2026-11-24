@@ -1,0 +1,30 @@
+[
+  {"rank": 5, "category": "viral", "headline": "Мазаалайд 3.6 тонн тэжээл", "media": [
+    {"file": "photos/mongol-3/r5-1.jpg", "kind": "illustration", "word": "", "credit": "Marcin Konsek · CC BY-SA 4.0", "focus": "50% 50%"},
+    {"file": "photos/mongol-3/r5-2.jpg", "kind": "file", "word": "мазаалай", "frame": {"cx": 0.3, "cy": 0.55, "z": 1.0}, "credit": "Hunter J. Causey · CC BY-SA 1.0", "focus": "50% 55%"},
+    {"file": "photos/mongol-3/r5-3.jpg", "kind": "illustration", "word": "Байгаль", "credit": "Bernard Gagnon · CC0", "focus": "50% 50%"},
+    {"file": "photos/mongol-3/r5-4.jpg", "kind": "illustration", "word": "1,250", "credit": "Bernard Gagnon · CC0", "focus": "50% 50%"}
+  ]},
+  {"rank": 4, "category": "entertainment", "headline": "Мягмар гарагт бүх нийтээр амарна", "media": [
+    {"file": "photos/mongol-3/r4-1.jpg", "kind": "file", "word": "", "credit": "Bernard Gagnon · CC0", "focus": "50% 50%"},
+    {"file": "photos/mongol-3/r4-2.jpg", "kind": "file", "word": "бахархлын", "credit": "xiquinhosilva (Flickr title «Statue of Genghis Khan at the Sükhbaatar Square») · CC BY 2.0", "focus": "50% 25%"},
+    {"file": "photos/mongol-3/r4-3.jpg", "kind": "file", "word": "бүх", "credit": "Quintin Soloviev · CC BY 4.0", "focus": "50% 50%"},
+    {"file": "photos/mongol-3/r4-4.jpg", "kind": "file", "word": "дахин", "frame": {"cx": 0.82, "cy": 0.3, "z": 1.0}, "credit": "Chinneeb · CC BY 4.0", "focus": "79% 30%"}
+  ]},
+  {"rank": 3, "category": "sports", "headline": "Дакарт жүдочин маань хүрэл авлаа", "media": [
+    {"file": "photos/mongol-3/r3-1.jpg", "kind": "file", "word": "", "frame": {"cx": 0.5, "cy": 0.6, "z": 1.0}, "credit": "Fawaz.tairou · CC BY 4.0", "focus": "50% 60%"},
+    {"file": "photos/mongol-3/r3-2.jpg", "kind": "file", "word": "олимпод", "frame": {"cx": 0.8, "cy": 0.55, "z": 1.2}, "credit": "Salma03regine · CC0", "focus": "50% 50%"},
+    {"file": "photos/mongol-3/r3-3.jpg", "kind": "illustration", "word": "жүдочин", "frame": {"cx": 0.4, "cy": 0.5, "z": 1.0}, "credit": "Schnuffel2002 · CC BY-SA 3.0", "focus": "50% 50%"}
+  ]},
+  {"rank": 2, "category": "entertainment", "headline": "Hwasa-гийн тоглолт дүүрсэнгүй", "media": [
+    {"file": "photos/mongol-3/r2-1.jpg", "kind": "file", "word": "", "frame": {"cx": 0.54, "cy": 0.16, "z": 2.0, "ty": 0.4}, "credit": "David Lee (Flickr title «HWASA in Seattle») · CC BY 2.0", "focus": "50% 32%"},
+    {"file": "photos/mongol-3/r2-3.jpg", "kind": "file", "word": "Буянт", "credit": "Chongkian · CC BY-SA 4.0", "focus": "50% 50%"},
+    {"file": "photos/mongol-3/r2-4.jpg", "kind": "illustration", "word": "танхим", "credit": "ProjectManhattan · CC BY-SA 3.0", "focus": "50% 50%"}
+  ]},
+  {"rank": 1, "category": "sports", "headline": "Хошорюү Кюшү басёд эргэн ирлээ", "media": [
+    {"file": "photos/mongol-3/r1-1.jpg", "kind": "file", "word": "", "frame": {"cx": 0.58, "cy": 0.14, "ty": 0.38, "z": 1.0}, "credit": "A2B48 · CC BY 4.0", "focus": "50% 14%"},
+    {"file": "photos/mongol-3/r1-2.jpg", "kind": "file", "word": "Кюшү", "credit": "Hirho · CC BY-SA 4.0", "focus": "50% 50%"},
+    {"file": "photos/mongol-3/r1-4.jpg", "kind": "file", "word": "Тэрээр", "frame": {"cx": 0.58, "cy": 0.14, "ty": 0.38, "z": 1.15}, "credit": "A2B48 · CC BY 4.0", "focus": "50% 16%"},
+    {"file": "photos/mongol-3/r1-3.jpg", "kind": "file", "word": "Эзэн", "credit": "FourTildes · CC BY-SA 3.0", "focus": "50% 50%"}
+  ]}
+]
